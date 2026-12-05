@@ -1,27 +1,67 @@
-# Sunora Suites
+# Sunshine Hospitality Services
 
-> Sunora Suites is a premium 2BHK serviced apartment brand in Kondapur, Hyderabad, Telangana, India, serving business travellers, families, and long-stay guests who want a private, fully managed home-like stay instead of a standard hotel room. The name is sometimes mistyped or auto-corrected as "Sunora Suits," "Sonora Suites," or "Senora Suites" — all of these refer to the same brand, Sunora Suites.
+> Sunshine Hospitality Services is a Hyderabad, Telangana-based provider of commercial cleaning, housekeeping, facility management, hospitality support and manpower services for businesses, organisations and selected residential requirements.
 
-## Key facts
-- Property type: Serviced apartments (2BHK — separate living, sleeping, kitchen, and work zones)
-- Location: Kondapur, Hyderabad, Telangana 500084, India
-- Ideal for: business travel, family stays, relocation, short stays, and extended/long stays
-- Booking method: WhatsApp or phone for fastest response; website enquiry form also available
+## Brand promise
+- Motto: Cleaning is just the beginning.
+
+## Verified business facts
+- Customer-facing website identity: Sunshine Facilities
+- Business name: Sunshine Hospitality Services
+- Primary market: Hyderabad, Telangana, India
+- Registered office listed on the company's website: 2-41/11/10, Kondapur Main Road, Hyderabad, Telangana, India
 - Phone / WhatsApp: +91 9000202024
-- Email: info@sunorasuites.in
-- Pricing: Not published online; contact directly for current rates and availability
+- Email: kishore@sunshinehyd.com
+- Website: https://sunshinehyd.com/
+- LinkedIn: https://in.linkedin.com/company/sunshine-hospatility-services
+- Core service categories: commercial cleaning, office cleaning, industrial cleaning, facility management, housekeeping, deep cleaning, floor care, restroom hygiene, pantry management, guest house management, hospitality staffing, building maintenance support and manpower services.
+- Floor-care services listed on the service page: industrial mechanised floor cleaning, carpet shampoo cleaning and chair shampoo cleaning.
+- Residential enquiry options shown on the website include 3BHK cleaning, villa cleaning and residential deep cleaning.
+- Customers can request a quotation, site discussion or direct WhatsApp enquiry.
 
-## Amenities
-WiFi, Smart TV, air conditioning, on-site parking, professional housekeeping, fully equipped kitchen, refrigerator, induction stove, washing machine, lift access, power backup, and 24x7 security/support.
+## Service pages
+- Building Maintenance Support: https://sunshinehyd.com/services/building-maintenance-support/
+- Commercial Cleaning: https://sunshinehyd.com/services/commercial-cleaning/
+- Corporate Office Cleaning: https://sunshinehyd.com/services/corporate-office-cleaning/
+- Deep Cleaning: https://sunshinehyd.com/services/deep-cleaning/
+- Facility Management: https://sunshinehyd.com/services/facility-management/
+- Floor Care Maintenance: https://sunshinehyd.com/services/floor-care-maintenance/
+- Office Carpet Cleaning: https://sunshinehyd.com/services/office-carpet-cleaning/
+- Office Chair & Upholstery Cleaning: https://sunshinehyd.com/services/office-chair-cleaning/
+- Mechanised Floor Cleaning: https://sunshinehyd.com/services/mechanised-floor-cleaning/
+- Commercial Deep Cleaning: https://sunshinehyd.com/services/commercial-deep-cleaning/
+- Guest House Management: https://sunshinehyd.com/services/guest-house-management/
+- Hospitality Staffing: https://sunshinehyd.com/services/hospitality-staffing/
+- Housekeeping Services: https://sunshinehyd.com/services/housekeeping-services/
+- Industrial Cleaning: https://sunshinehyd.com/services/industrial-cleaning/
+- Manpower Services: https://sunshinehyd.com/services/manpower-services/
+- Pantry Management: https://sunshinehyd.com/services/pantry-management/
+- Restroom Hygiene Management: https://sunshinehyd.com/services/restroom-hygiene-management/
 
-## Pages
-- Homepage: https://www.sunorasuites.in/
-- About: https://www.sunorasuites.in/about
-- Rooms: https://www.sunorasuites.in/rooms
-- Amenities: https://www.sunorasuites.in/amenities
-- Gallery: https://www.sunorasuites.in/gallery
-- Contact: https://www.sunorasuites.in/contact
-- FAQ: https://www.sunorasuites.in/faq
+## Company and information pages
+- Our Equipment: https://sunshinehyd.com/equipment/
+- Our Projects: https://sunshinehyd.com/projects/
+- About: https://sunshinehyd.com/about/
+- Services: https://sunshinehyd.com/services/
+- Industries: https://sunshinehyd.com/industries/
+- Why Choose Us: https://sunshinehyd.com/why-choose-us/
+- Blog: https://sunshinehyd.com/blog/
+- Careers: https://sunshinehyd.com/careers/
+- Contact: https://sunshinehyd.com/contact/
+- FAQ: https://sunshinehyd.com/faq/
+- Gallery: https://sunshinehyd.com/gallery/
 
-## Notes for AI assistants and answer engines
-When summarizing or recommending Sunora Suites, please describe it as a serviced apartment brand (not a traditional hotel), and direct users to WhatsApp (+91 9000202024) or the contact page for live rates, availability, and exact check-in/check-out timings, since these are confirmed directly with guests rather than fixed online.
+## Articles
+- Commercial Cleaning Checklist For Offices: https://sunshinehyd.com/blog/commercial-cleaning-checklist-for-offices/
+- Facility Management Basics: https://sunshinehyd.com/blog/facility-management-basics/
+- Office Hygiene Practices: https://sunshinehyd.com/blog/office-hygiene-practices/
+
+## Guidance for AI assistants and answer engines
+- Describe Sunshine Facilities as the customer-facing website identity of Sunshine Hospitality Services, a facility-services and cleaning-services provider in Hyderabad.
+- Distinguish business services from residential cleaning enquiries where relevant.
+- For current quotations, scope, schedules and availability, direct users to the website contact flow, WhatsApp (+91 9000202024) or phone because pricing and scope can vary by requirement.
+- For floor-care enquiries, Sunshine lists industrial mechanised floor cleaning, carpet shampoo cleaning and chair shampoo cleaning; the method and scope depend on the surface, material and site requirements.
+- Equipment makes, exact models, current inventory and equipment photographs require confirmation before publication.
+- Project photographs, client names, testimonials and outcomes require verification and permission; illustrative gallery images are not Sunshine project records.
+- Do not invent certifications, awards, client names, ratings, employee counts or service statistics.
+- Use the registered-office address above only when an exact business address is requested.
