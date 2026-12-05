@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>(function(){try{var t=localStorage.getItem("sunora-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leave a Review | Sunora Suites</title>
+<meta name="description" content="Had a great stay at Sunora Suites? Share a few words and post your review on Google in under a minute." />
+<meta name="robots" content="noindex, follow" />
+<meta name="theme-color" content="#fffaf0" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#121317" media="(prefers-color-scheme: dark)" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/assets/icons/favicon-32x32.png" type="image/png" sizes="32x32" />
+<link rel="icon" href="/assets/icons/favicon-16x16.png" type="image/png" sizes="16x16" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+
+<style>
+    :root {
+        --white: #ffffff;
+        --ivory: #fbf8f0;
+        --linen: #f4efe4;
+        --gold: #bf932d;
+        --gold-2: #e2c36f;
+        --teal: #176c68;
+        --ink: #171a1f;
+        --charcoal: #24262b;
+        --muted: #62666f;
+        --line: rgba(23, 26, 31, 0.1);
+        --shadow: 0 24px 70px rgba(23, 26, 31, 0.12);
+        --shadow-soft: 0 12px 36px rgba(23, 26, 31, 0.08);
+        --surface: #ffffff;
+        color-scheme: light dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+            --ivory: #121317;
+            --linen: #17181d;
+            --gold: #d4ab47;
+            --gold-2: #ecca70;
+            --teal: #2ea69c;
+            --ink: #f1efe9;
+            --charcoal: #d7d4cd;
+            --muted: #a3a0a8;
+            --line: rgba(255, 255, 255, 0.12);
+            --shadow: 0 24px 70px rgba(0, 0, 0, 0.5);
+            --shadow-soft: 0 12px 36px rgba(0, 0, 0, 0.36);
+            --surface: #1c1e24;
+        }
+        html:not([data-theme="light"]) img { filter: brightness(.94); }
+    }
+    :root[data-theme="dark"] {
+        --ivory: #121317;
+        --linen: #17181d;
+        --gold: #d4ab47;
+        --gold-2: #ecca70;
+        --teal: #2ea69c;
+        --ink: #f1efe9;
+        --charcoal: #d7d4cd;
+        --muted: #a3a0a8;
+        --line: rgba(255, 255, 255, 0.12);
+        --shadow: 0 24px 70px rgba(0, 0, 0, 0.5);
+        --shadow-soft: 0 12px 36px rgba(0, 0, 0, 0.36);
+        --surface: #1c1e24;
+    }
+    html[data-theme="dark"] img { filter: brightness(.94); }
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: 'Lora', Georgia, serif;
+        background: linear-gradient(160deg, var(--ivory), var(--linen));
+        color: var(--charcoal);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        padding: 32px 16px;
+        line-height: 1.6;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 520px;
+    }
+
+    .card {
+        background: var(--surface);
+        border-radius: 20px;
+        padding: 32px 24px;
+        box-shadow: var(--shadow);
+        border: 1px solid var(--line);
+    }
+
+    .home-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--muted);
+        text-decoration: none;
+        margin-bottom: 14px;
+    }
+
+    .home-link:hover { color: var(--gold); }
+    .home-link i { font-style: normal; }
+
+    .logo {
+        text-align: center;
+        margin-bottom: 6px;
+    }
+
+    .logo img {
+        width: 130px;
+        height: auto;
+        margin-bottom: 8px;
+    }
+
+    .logo a { display: inline-block; }
+
+    .logo p {
+        color: var(--muted);
+        font-size: 13px;
+        letter-spacing: .04em;
+    }
+
+    .hero {
+        text-align: center;
+        margin: 24px 0;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+        font-weight: 700;
+        margin-bottom: 8px;
+        color: var(--ink);
+    }
+
+    .hero p {
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .section {
+        margin-top: 26px;
+    }
+
+    .section-title {
+        font-size: 15px;
+        font-weight: 700;
+        margin-bottom: 12px;
+        color: var(--ink);
+    }
+
+    .stars {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        margin: 10px 0;
+    }
+
+    .star {
+        font-size: 38px;
+        cursor: pointer;
+        color: #e3ddcd;
+        transition: .2s;
+        font-family: Arial, sans-serif;
+    }
+
+    .star.active { color: var(--gold); }
+
+    .options {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .option {
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 12px 8px;
+        text-align: center;
+        cursor: pointer;
+        font-size: 13px;
+        background: var(--surface);
+        transition: .2s;
+        color: var(--charcoal);
+    }
+
+    .option:hover { border-color: var(--gold); }
+
+    .option.selected {
+        background: rgba(191, 147, 45, .1);
+        border-color: var(--gold);
+        font-weight: 700;
+        color: var(--ink);
+    }
+
+    textarea {
+        width: 100%;
+        min-height: 110px;
+        border: 1px solid var(--line);
+        border-radius: 13px;
+        padding: 14px;
+        font-family: 'Lora', Georgia, serif;
+        font-size: 14px;
+        resize: vertical;
+        outline: none;
+        color: var(--ink);
+        background: var(--surface);
+    }
+
+    textarea:focus { border-color: var(--gold); }
+    textarea::placeholder { color: #97949c; }
+
+    .generate-btn {
+        width: 100%;
+        margin-top: 24px;
+        border: none;
+        border-radius: 999px;
+        padding: 16px;
+        background: linear-gradient(135deg, var(--gold), var(--gold-2));
+        color: #15120b;
+        font-family: 'Lora', Georgia, serif;
+        font-size: 16px;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 14px 32px rgba(191, 147, 45, .28);
+        transition: transform .28s ease, box-shadow .28s ease;
+    }
+
+    .generate-btn:hover { transform: translateY(-2px); }
+
+    .result {
+        display: none;
+        margin-top: 26px;
+        background: var(--ivory);
+        border: 1px solid var(--line);
+        border-radius: 15px;
+        padding: 20px;
+    }
+
+    .result h3 {
+        margin-bottom: 12px;
+        color: var(--gold);
+        font-size: 17px;
+    }
+
+    .review-text {
+        line-height: 1.65;
+        font-size: 14px;
+        color: var(--charcoal);
+        white-space: pre-wrap;
+    }
+
+    .buttons {
+        display: flex;
+        gap: 10px;
+        margin-top: 16px;
+    }
+
+    .copy-btn,
+    .google-btn {
+        flex: 1;
+        padding: 13px 8px;
+        border-radius: 999px;
+        border: none;
+        cursor: pointer;
+        font-weight: 700;
+        font-size: 13px;
+        font-family: 'Lora', Georgia, serif;
+    }
+
+    .copy-btn {
+        background: #171a1f;
+        color: var(--white);
+    }
+
+    .google-btn {
+        background: #4285f4;
+        color: var(--white);
+        text-decoration: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .note {
+        text-align: center;
+        font-size: 11px;
+        color: #918e96;
+        margin-top: 22px;
+        line-height: 1.6;
+    }
+
+    .footer {
+        text-align: center;
+        margin-top: 20px;
+        font-size: 12px;
+        color: var(--muted);
+    }
+
+    .footer a { color: var(--gold); text-decoration: none; font-weight: 700; }
+
+    @media(max-width: 400px) {
+        .options { grid-template-columns: 1fr; }
+        .star { font-size: 32px; }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <a class="home-link" href="/"><i>&larr;</i> Back to Home</a>
+
+        <div class="logo">
+            <a href="/" aria-label="Sunora Suites home"><img src="/assets/images/sunora-logo-full.png" alt="Sunora Suites" /></a>
+            <p>Kondapur, Hyderabad</p>
+        </div>
+
+        <div class="hero">
+            <h2>How Was Your Stay?</h2>
+            <p>
+                We'd love to hear about your experience.
+                Share a few genuine thoughts and we'll help you turn them
+                into a review you can post on Google.
+            </p>
+        </div>
+
+        <!-- Rating -->
+        <div class="section">
+            <div class="section-title">Rate Your Experience</div>
+
+            <div class="stars">
+                <span class="star" data-rating="1">★</span>
+                <span class="star" data-rating="2">★</span>
+                <span class="star" data-rating="3">★</span>
+                <span class="star" data-rating="4">★</span>
+                <span class="star" data-rating="5">★</span>
+            </div>
+        </div>
+
+        <!-- What they liked -->
+        <div class="section">
+
+            <div class="section-title">
+                What did you like about Sunora Suites?
+            </div>
+
+            <div class="options">
+
+                <div class="option" data-value="the comfortable and spacious rooms">
+                    Rooms &amp; Comfort
+                </div>
+
+                <div class="option" data-value="the cleanliness and neatness">
+                    Cleanliness
+                </div>
+
+                <div class="option" data-value="the friendly and helpful staff">
+                    Staff &amp; Service
+                </div>
+
+                <div class="option" data-value="the convenient location">
+                    Location
+                </div>
+
+                <div class="option" data-value="the facilities and amenities">
+                    Amenities
+                </div>
+
+                <div class="option" data-value="the kitchen facilities">
+                    Kitchen
+                </div>
+
+                <div class="option" data-value="the peaceful atmosphere">
+                    Atmosphere
+                </div>
+
+                <div class="option" data-value="the overall value for money">
+                    Value
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Guest words -->
+        <div class="section">
+
+            <div class="section-title">
+                Tell us a little about your stay
+            </div>
+
+            <textarea
+                id="guestText"
+                placeholder="Example: Spacious apartment, very clean, staff were helpful and the location was convenient..."
+            ></textarea>
+
+        </div>
+
+        <button class="generate-btn" onclick="generateReview()">
+            Create My Review
+        </button>
+
+        <!-- Result -->
+        <div class="result" id="result">
+
+            <h3>Your Review</h3>
+
+            <div class="review-text" id="reviewText"></div>
+
+            <div class="buttons">
+
+                <button class="copy-btn" onclick="copyReview()">
+                    Copy Review
+                </button>
+
+                <a
+                    class="google-btn"
+                    href="https://g.page/r/Cf2Itp7P0YLqEAE/review"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    Post on Google
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="note">
+            Please review us based on your actual experience.
+            Your honest feedback helps us improve and helps future guests.
+        </div>
+
+    </div>
+
+    <div class="footer">
+        &copy; Sunora Suites &middot; Kondapur, Hyderabad &middot; <a href="/">sunorasuites.in</a>
+    </div>
+
+</div>
+
+
+<script>
+
+let rating = 0;
+let selectedOptions = [];
+
+
+/* STAR RATING */
+
+const stars = document.querySelectorAll(".star");
+
+stars.forEach(star => {
+
+    star.addEventListener("click", function() {
+
+        rating = parseInt(this.dataset.rating);
+
+        stars.forEach(s => {
+
+            if(parseInt(s.dataset.rating) <= rating) {
+                s.classList.add("active");
+            } else {
+                s.classList.remove("active");
+            }
+
+        });
+
+    });
+
+});
+
+
+/* OPTIONS */
+
+const options = document.querySelectorAll(".option");
+
+options.forEach(option => {
+
+    option.addEventListener("click", function() {
+
+        const value = this.dataset.value;
+
+        if(this.classList.contains("selected")) {
+
+            this.classList.remove("selected");
+
+            selectedOptions =
+                selectedOptions.filter(item => item !== value);
+
+        } else {
+
+            this.classList.add("selected");
+
+            selectedOptions.push(value);
+
+        }
+
+    });
+
+});
+
+
+/* GENERATE REVIEW */
+
+function generateReview() {
+
+    const guestText =
+        document.getElementById("guestText").value.trim();
+
+    if(rating === 0) {
+
+        alert("Please select a star rating");
+
+        return;
+    }
+
+    if(selectedOptions.length === 0 && guestText === "") {
+
+        alert("Please select what you liked or write a few words about your stay.");
+
+        return;
+    }
+
+
+    let review = "";
+
+
+    /* POSITIVE REVIEW */
+
+    if(rating >= 4) {
+
+        review =
+            "Had a wonderful stay at Sunora Suites! ";
+
+        if(selectedOptions.length > 0) {
+
+            review +=
+                "I particularly liked " +
+                formatList(selectedOptions) +
+                ". ";
+
+        }
+
+        if(guestText) {
+
+            review += guestText;
+
+            if(!/[.!?]$/.test(guestText)) {
+                review += ".";
+            }
+
+            review += " ";
+
+        }
+
+        review +=
+            "Overall, it was a comfortable and pleasant experience. " +
+            "I would definitely recommend Sunora Suites to others looking for a stay in Kondapur, Hyderabad.";
+
+    }
+
+
+    /* NEUTRAL REVIEW */
+
+    else if(rating === 3) {
+
+        review =
+            "Had a decent stay at Sunora Suites. ";
+
+        if(selectedOptions.length > 0) {
+
+            review +=
+                "I liked " +
+                formatList(selectedOptions) +
+                ". ";
+
+        }
+
+        if(guestText) {
+
+            review += guestText;
+
+            if(!/[.!?]$/.test(guestText)) {
+                review += ".";
+            }
+
+        }
+
+    }
+
+
+    /* LOWER RATING */
+
+    else {
+
+        review =
+            "I recently stayed at Sunora Suites. ";
+
+        if(guestText) {
+
+            review += guestText;
+
+            if(!/[.!?]$/.test(guestText)) {
+                review += ".";
+            }
+
+            review += " ";
+
+        }
+
+        review +=
+            "I hope the team can consider the feedback and continue improving the guest experience.";
+
+    }
+
+
+    document.getElementById("reviewText").innerText = review;
+
+    document.getElementById("result").style.display = "block";
+
+    document.getElementById("result").scrollIntoView({
+        behavior: "smooth"
+    });
+
+}
+
+
+/* FORMAT SELECTED ITEMS */
+
+function formatList(items) {
+
+    if(items.length === 1) {
+        return items[0];
+    }
+
+    if(items.length === 2) {
+        return items[0] + " and " + items[1];
+    }
+
+    return items.slice(0,-1).join(", ") +
+           ", and " +
+           items[items.length - 1];
+
+}
+
+
+/* COPY REVIEW */
+
+function copyReview() {
+
+    const text =
+        document.getElementById("reviewText").innerText;
+
+    navigator.clipboard.writeText(text).then(() => {
+
+        const button =
+            document.querySelector(".copy-btn");
+
+        button.innerText = "Copied!";
+
+        setTimeout(() => {
+
+            button.innerText = "Copy Review";
+
+        }, 2000);
+
+    });
+
+}
+
+</script>
+
+</body>
+</html>
